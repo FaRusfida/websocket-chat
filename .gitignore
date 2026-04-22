@@ -1,0 +1,19 @@
+# Node / React
+Web_socket/node_modules/
+Web_socket/dist/
+
+# Java / Spring Boot
+demoWebsocket/demoWebsocket/target/
+*.class
+
+# Uploaded files
+demoWebsocket/uploads/
+
+# Logs
+*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
