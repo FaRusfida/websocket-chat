@@ -1,4 +1,4 @@
-# Experiment 10: Real-Time WebSocket Chat Application
+# Real-Time WebSocket Chat Application
 
 ## 1. Project Overview
 
